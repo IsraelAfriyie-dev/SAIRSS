@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Highway network at dusk with flowing connected traffic">
+<defs>
+<linearGradient id="hsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#091f2d"/><stop offset="0.6" stop-color="#0c2a3b"/><stop offset="1" stop-color="#103b4d"/></linearGradient>
+<radialGradient id="hglow" cx="0.72" cy="0.3" r="0.6"><stop offset="0" stop-color="#15616b" stop-opacity="0.65"/><stop offset="1" stop-color="#0c2a3b" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1600" height="900" fill="url(#hsky)"/><rect width="1600" height="900" fill="url(#hglow)"/>
+<!-- distant skyline -->
+<g fill="#0e3141" opacity="0.8">
+<rect x="120" y="340" width="40" height="180"/><rect x="175" y="300" width="30" height="220"/><rect x="215" y="360" width="46" height="160"/><rect x="1360" y="320" width="36" height="200"/><rect x="1405" y="360" width="30" height="160"/><rect x="1445" y="300" width="44" height="220"/>
+</g>
+<!-- ground -->
+<rect y="520" width="1600" height="380" fill="#0d2b38"/>
+<g stroke="#17465a" stroke-width="1.5" opacity="0.5"><path d="M0 600 H1600 M0 680 H1600 M0 780 H1600"/><path d="M700 520 L450 900 M900 520 L1150 900 M800 520 L800 900"/></g>
+<!-- sweeping highway -->
+<path d="M560 520 C680 640 540 760 300 900 L760 900 C940 760 860 640 800 520 Z" fill="#163440"/>
+<path d="M800 520 C860 640 980 720 1320 900 L1600 900 L1600 760 C1200 660 1040 600 1000 520 Z" fill="#163440"/>
+<!-- flowing lane streaks (teal = direction of travel) -->
+<g stroke="#5fe3d6" stroke-width="5" stroke-linecap="round" opacity="0.85">
+<line x1="660" y1="560" x2="648" y2="600"/><line x1="628" y1="640" x2="610" y2="690"/><line x1="588" y1="740" x2="560" y2="800"/>
+</g>
+<g stroke="#8fe8dd" stroke-width="4" stroke-linecap="round" opacity="0.6">
+<line x1="900" y1="560" x2="930" y2="610"/><line x1="970" y1="660" x2="1030" y2="720"/><line x1="1080" y1="760" x2="1180" y2="840"/>
+</g>
+<g stroke="#f4b740" stroke-width="4" stroke-linecap="round" opacity="0.55">
+<line x1="720" y1="560" x2="716" y2="610"/><line x1="710" y1="660" x2="700" y2="720"/>
+</g>
+<!-- gantry with sensors -->
+<g transform="translate(540,470)"><rect x="0" y="0" width="520" height="12" rx="4" fill="#0a3340"/><rect x="0" y="0" width="12" height="70" fill="#0a3340"/><rect x="508" y="0" width="12" height="70" fill="#0a3340"/><circle cx="150" cy="6" r="6" fill="#5fe3d6"/><circle cx="300" cy="6" r="6" fill="#5fe3d6"/><circle cx="430" cy="6" r="6" fill="#5fe3d6"/></g>
+<!-- v2x arcs -->
+<g fill="none" stroke="#5fe3d6" opacity="0.25" stroke-width="2"><circle cx="690" cy="476" r="60"/><circle cx="690" cy="476" r="100"/><circle cx="990" cy="476" r="60"/></g>
+</svg>
