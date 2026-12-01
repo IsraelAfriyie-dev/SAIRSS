@@ -127,6 +127,23 @@ h3{font-size:1.2rem;font-weight:600}
 .about-hero{background-image:linear-gradient(90deg,rgba(9,31,45,.95),rgba(9,31,45,.72) 52%,rgba(9,31,45,.3)),url('assets/highway.svg')}
 .research-hero{background-image:linear-gradient(90deg,rgba(9,31,45,.95),rgba(9,31,45,.72) 55%,rgba(9,31,45,.32)),url('assets/connected.svg')}
 
+/* ---------- National deployment vision (map background section) ---------- */
+.deploy-vision{position:relative;overflow:hidden;color:#fff;display:flex;align-items:center;min-height:60vh;
+  padding:clamp(60px,9vw,118px) var(--pad);
+  background-image:linear-gradient(90deg,rgba(9,31,45,.94) 0%,rgba(9,31,45,.82) 40%,rgba(9,31,45,.5) 72%,rgba(9,31,45,.3) 100%),url('assets/deployment-map.jpg');
+  background-size:cover;background-position:center}
+.deploy-inner{position:relative;z-index:2;max-width:650px}
+.deploy-vision h2{color:#fff}
+.deploy-vision p{color:#dcebee}
+.deploy-vision .eyebrow{color:var(--aqua)}
+.deploy-vision .eyebrow:before{background:var(--aqua)}
+.vision-disclaimer{margin-top:22px;font-size:13px;color:#a8ccd2;border-left:3px solid var(--teal-bright);padding-left:14px;max-width:580px}
+.vision-disclaimer strong{color:#cdeae6}
+@media(max-width:700px){
+  .deploy-vision{min-height:auto;
+    background-image:linear-gradient(180deg,rgba(9,31,45,.9),rgba(9,31,45,.74)),url('assets/deployment-map.jpg')}
+}
+
 /* ---------- Sections ---------- */
 .section{padding:clamp(52px,7vw,82px) var(--pad);scroll-margin-top:90px}
 .section>p:not(.eyebrow){max-width:880px}
